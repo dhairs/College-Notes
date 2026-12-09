@@ -6,5 +6,6 @@
   "cssTheme": "Minimal",
   "nativeMenus": true,
   "translucency": true,
-  "showViewHeader": true
+  "showViewHeader": true,
+  "showRibbon": true
 }
